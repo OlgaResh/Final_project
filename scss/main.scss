@@ -1,0 +1,70 @@
+@import 'variables';
+@import 'reset';
+@import 'base';
+
+@import 'header';
+@import 'home';
+@import 'footer';
+
+@import 'media';
+@import 'school';
+@media (max-width: 992px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .hero__title {
+    font-size: 48px;
+  }
+
+  .about__content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .goals__wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .news__grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .hero__title {
+    font-size: 36px;
+  }
+
+  .hero__buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .partners__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contacts__wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+@media (max-width: 480px) {
+  .team__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .partners__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

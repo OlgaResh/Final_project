@@ -1,0 +1,104 @@
+body {
+  font-family: $font-main;
+  font-size: 18px;
+  line-height: 150%;
+  color: $text-dark;
+  background-image: url('../img/bg.jpg');
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  background-position: center top;
+}
+
+/* Заголовки */
+
+h1 {
+  font-size: 64px;
+  font-weight: 500;
+  line-height: 110%;
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+h4 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+h5 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Контейнер */
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Кнопки */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 54px;
+  padding: 0 28px;
+  border-radius: 999px;
+  font-size: 24px;
+  font-weight: 500;
+  transition: $transition;
+}
+
+.btn--blue {
+  background: $blue-main;
+  color: $white;
+}
+
+.btn--yellow {
+  background: $yellow-main;
+  color: $text-dark;
+}
+
+.btn--outline {
+  border: 1px solid $text-dark;
+  color: $text-dark;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+a {
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.75;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
